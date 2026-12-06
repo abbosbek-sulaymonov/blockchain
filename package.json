@@ -20,9 +20,9 @@
     "format:check": "prettier --check \"**/*.{ts,tsx,js,json,md,sol}\""
   },
   "devDependencies": {
-    "prettier": "^3.6.2",
-    "prettier-plugin-solidity": "^2.1.0",
-    "turbo": "^2.10.12",
-    "typescript": "^5.9.3"
+    "prettier": "^3.10.1",
+    "prettier-plugin-solidity": "^2.5.0",
+    "turbo": "^2.11.13",
+    "typescript": "^7.0.2"
   }
 }
